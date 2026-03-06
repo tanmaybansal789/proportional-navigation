@@ -206,19 +206,16 @@ class ProportionalNavigator {
             return new THREE.Vector3(0, 0, 0);
         }
 
-        // LOS rate (omega) = (r × v) / |r|²
         const losRate = relativePos
                     .clone()
                     .cross(relativeVel)
                     .divideScalar(relativePos.lengthSq());
 
-        // Normalized interceptor velocity (handle zero velocity case)
         const interceptorSpeed = vel1.length();
         const interceptorVelNorm = interceptorSpeed < 0.01 ?
-            new THREE.Vector3(1, 0, 0) : // Default forward direction if no velocity
+            new THREE.Vector3(1, 0, 0) :
             vel1.clone().divideScalar(interceptorSpeed);
 
-        // Proportional navigation: a = -N * |v_rel| * (v_interceptor_norm × ω)
         const lateralAcc = interceptorVelNorm.cross(losRate)
             .multiplyScalar(-this.navigationConst * relativeVel.length());
 
