@@ -1,0 +1,28 @@
+{
+  "name": "proportional-navigation",
+  "version": "1.0.0",
+  "description": "Proportional navigation visualisation",
+  "keywords": [
+    "navigation",
+    "3d",
+    "visualise"
+  ],
+  "homepage": "https://github.com/tanmaybansal789/proportional-navigation#readme",
+  "bugs": {
+    "url": "https://github.com/tanmaybansal789/proportional-navigation/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tanmaybansal789/proportional-navigation.git"
+  },
+  "license": "ISC",
+  "author": "Tanmay Bansal",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "three": "^0.183.2"
+  }
+}
